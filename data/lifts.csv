@@ -1,0 +1,23 @@
+lift_id,name,from_node,to_node,type,length_m,elev_gain_m,ride_min,capacity_pph,wait_weekday,wait_weekend,wait_source
+1,Sunčana dolina,N1,N4,4-Chairlift,963,191,6.10,2070,1.0,6.0,assumed (village lift)
+2,Malo jezero,N1,N1_MJ,Disk lift,450,76,2.30,880,0.5,4.0,assumed (nursery / ski school)
+3,Krst,N1,N4,4-Chairlift,671,116,4.30,2018,1.0,6.0,assumed (village lift)
+4,Pančićev vrh,N1,N2,4-Chairlift,1393,248,4.63,2400,1.5,10.0,spec (central arterial)
+5,Treska,N1,N4,T-bar,781,200,5.40,900,1.0,5.0,assumed (village lift)
+6,Duboka 1,N5,N2,4-Chairlift,1409,385,4.68,1800,0.5,4.0,spec (peripheral / mid-mountain)
+7,Karaman greben,N1,N3,6-Chairlift,1225,173,4.08,3000,1.5,10.0,spec (central arterial)
+8,Mali karaman,N3,N7,4-Chairlift,1042,193,6.67,2400,1.0,10.0,spec weekend / assumed weekday
+8a,Mali karaman A,N3,N7,Disk lift,1082,193,5.00,900,1.0,6.0,assumed
+9,Marine vode,N9,N7,Disk lift,909,187,4.50,1800,1.0,3.0,assumed
+9a,Marine vode A,N9,N7,Disk lift,909,187,4.50,900,1.0,3.0,assumed
+10,Karaman,N9,N7,Disk lift,857,140,4.50,900,1.0,3.0,assumed
+11,Jaram,N9,N9_JA,Disk lift,598,68,3.00,900,1.0,2.0,assumed
+12,Gobelja relej,N9,N9_GR,Disk lift,705,180,3.50,960,1.0,2.0,assumed
+13,Gobelja,N9,N9_GO,4-Chairlift,878,232,3.35,2400,0.5,1.5,spec (outer / advanced sector)
+14,Kneževske bare,N8,N3,Disk lift,836,149,4.50,900,1.0,3.0,assumed
+15,Brzeće–Mali Karaman,N10,N7,Gondola,3745,844,12.50,1600,1.0,3.0,assumed
+19,Gvozdac,N8,N7,6-Chairlift,1500,384,4.12,1800,0.5,1.5,spec (outer / advanced sector)
+20,Duboka 2,N5,N3,4-Chairlift,1107,395,3.68,1800,1.0,4.0,spec weekend / assumed weekday
+21,Krčmar,N6,N2,6-Chairlift,1939,471,6.47,1800,0.5,4.0,spec (peripheral / mid-mountain)
+22,Mašinac,N1,N1_MS,Disk lift,300,45,2.00,450,0.5,4.0,assumed (nursery / ski school)
+24,Vučak 2,N3,N3_VU,Disk lift,222,20,2.50,706,0.5,3.0,assumed (nursery)

@@ -1,0 +1,9 @@
+experiment,scenario,skill,crowd,t_max,status,objective,gross_enjoyment,lift_rides,runs,distinct_slopes,max_repeats_one_slope,slope_concentration_hhi,ski_km,vertical_m,ski_min,lift_ride_min,queue_min,total_min,central_lift_rides,central_lift_share,hubs_visited,hubs,runs_nursery,runs_blue,runs_red,runs_black,solve_s,closed_lifts,diminishing_returns,arterial_rides_4_7
+E2 crowd sensitivity,E2-Beginner-weekday,Beginner,weekday,360.0,Optimal,74.79,83.295,34,41,17,7,0.076,43.85,7754,175.4,152.9,31.5,359.8,18,0.529,8,N1 N2 N3 N4 N7 N8 N9 N10,4,37,0,0,0.3,,True,6
+E2 crowd sensitivity,E2-Beginner-weekend,Beginner,weekend,360.0,Optimal,60.2,66.951,27,35,13,8,0.113,37.73,6869,150.9,125.0,84.0,360.0,6,0.222,7,N1 N3 N4 N7 N8 N9 N10,2,33,0,0,0.3,,True,1
+E2 crowd sensitivity,E2-Intermediate-weekday,Intermediate,weekday,360.0,Optimal,136.43,146.675,41,49,19,8,0.073,57.2,9644,137.3,185.2,37.5,360.0,16,0.39,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,44,5,0,0.33,,True,6
+E2 crowd sensitivity,E2-Intermediate-weekend,Intermediate,weekend,360.0,Optimal,107.79,115.542,31,39,15,8,0.097,46.03,8862,110.5,149.9,99.5,359.9,5,0.161,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,34,5,0,0.18,,True,1
+E2 crowd sensitivity,E2-Advanced-weekday,Advanced,weekday,360.0,Optimal,132.92,144.915,48,52,21,4,0.055,60.12,14424,103.1,218.3,38.5,359.9,14,0.292,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,16,34,2,0.16,,True,11
+E2 crowd sensitivity,E2-Advanced-weekend,Advanced,weekend,360.0,Optimal,107.29,116.543,37,44,15,7,0.083,51.32,12448,88.0,165.1,106.5,359.5,2,0.054,8,N1 N2 N3 N5 N6 N7 N8 N9,0,16,24,4,0.38,,True,2
+E2 crowd sensitivity,E2-Expert-weekday,Expert,weekday,360.0,Optimal,111.16,124.409,53,57,18,5,0.062,63.02,18874,84.0,244.9,31.0,359.9,3,0.057,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,9,19,29,0.21,,True,3
+E2 crowd sensitivity,E2-Expert-weekend,Expert,weekend,360.0,Optimal,92.03,102.035,40,43,18,4,0.067,48.69,15070,64.9,192.0,103.0,359.9,1,0.025,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,7,13,23,0.37,,True,1

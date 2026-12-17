@@ -1,0 +1,49 @@
+experiment,scenario,skill,crowd,t_max,status,objective,gross_enjoyment,lift_rides,runs,distinct_slopes,max_repeats_one_slope,slope_concentration_hhi,ski_km,vertical_m,ski_min,lift_ride_min,queue_min,total_min,central_lift_rides,central_lift_share,hubs_visited,hubs,runs_nursery,runs_blue,runs_red,runs_black,solve_s,closed_lifts,diminishing_returns,arterial_rides_4_7,weather,dr
+E1 skill profiles,E1-Beginner,Beginner,weekday,360.0,Optimal,74.79,83.295,34,41,17,7,0.076,43.85,7754,175.4,152.9,31.5,359.8,18,0.529,8,N1 N2 N3 N4 N7 N8 N9 N10,4,37,0,0,0.27,,True,6,,
+E1 skill profiles,E1-Intermediate,Intermediate,weekday,360.0,Optimal,136.43,146.675,41,49,19,8,0.073,57.2,9644,137.3,185.2,37.5,360.0,16,0.39,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,44,5,0,0.5,,True,6,,
+E1 skill profiles,E1-Advanced,Advanced,weekday,360.0,Optimal,132.92,144.915,48,52,21,4,0.055,60.12,14424,103.1,218.3,38.5,359.9,14,0.292,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,16,34,2,0.18,,True,11,,
+E1 skill profiles,E1-Expert,Expert,weekday,360.0,Optimal,111.16,124.409,53,57,18,5,0.062,63.02,18874,84.0,244.9,31.0,359.9,3,0.057,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,9,19,29,0.15,,True,3,,
+E2 crowd sensitivity,E2-Beginner-weekday,Beginner,weekday,360.0,Optimal,74.79,83.295,34,41,17,7,0.076,43.85,7754,175.4,152.9,31.5,359.8,18,0.529,8,N1 N2 N3 N4 N7 N8 N9 N10,4,37,0,0,0.3,,True,6,,
+E2 crowd sensitivity,E2-Beginner-weekend,Beginner,weekend,360.0,Optimal,60.2,66.951,27,35,13,8,0.113,37.73,6869,150.9,125.0,84.0,360.0,6,0.222,7,N1 N3 N4 N7 N8 N9 N10,2,33,0,0,0.3,,True,1,,
+E2 crowd sensitivity,E2-Intermediate-weekday,Intermediate,weekday,360.0,Optimal,136.43,146.675,41,49,19,8,0.073,57.2,9644,137.3,185.2,37.5,360.0,16,0.39,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,44,5,0,0.33,,True,6,,
+E2 crowd sensitivity,E2-Intermediate-weekend,Intermediate,weekend,360.0,Optimal,107.79,115.542,31,39,15,8,0.097,46.03,8862,110.5,149.9,99.5,359.9,5,0.161,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,34,5,0,0.18,,True,1,,
+E2 crowd sensitivity,E2-Advanced-weekday,Advanced,weekday,360.0,Optimal,132.92,144.915,48,52,21,4,0.055,60.12,14424,103.1,218.3,38.5,359.9,14,0.292,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,16,34,2,0.16,,True,11,,
+E2 crowd sensitivity,E2-Advanced-weekend,Advanced,weekend,360.0,Optimal,107.29,116.543,37,44,15,7,0.083,51.32,12448,88.0,165.1,106.5,359.5,2,0.054,8,N1 N2 N3 N5 N6 N7 N8 N9,0,16,24,4,0.38,,True,2,,
+E2 crowd sensitivity,E2-Expert-weekday,Expert,weekday,360.0,Optimal,111.16,124.409,53,57,18,5,0.062,63.02,18874,84.0,244.9,31.0,359.9,3,0.057,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,9,19,29,0.21,,True,3,,
+E2 crowd sensitivity,E2-Expert-weekend,Expert,weekend,360.0,Optimal,92.03,102.035,40,43,18,4,0.067,48.69,15070,64.9,192.0,103.0,359.9,1,0.025,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,7,13,23,0.37,,True,1,,
+E3 wind closure,E3-Beginner-open,Beginner,weekday,360.0,Optimal,74.79,83.295,34,41,17,7,0.076,43.85,7754,175.4,152.9,31.5,359.8,18,0.529,8,N1 N2 N3 N4 N7 N8 N9 N10,4,37,0,0,0.33,,True,6,open,
+E3 wind closure,E3-Beginner-wind,Beginner,weekday,360.0,Optimal,68.0,78.004,40,40,16,4,0.07,40.39,5164,161.5,159.1,39.0,359.7,22,0.55,6,N1 N3 N4 N7 N8 N9,6,34,0,0,0.19,4 19 15,True,4,wind,
+E3 wind closure,E3-Intermediate-open,Intermediate,weekday,360.0,Optimal,136.43,146.675,41,49,19,8,0.073,57.2,9644,137.3,185.2,37.5,360.0,16,0.39,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,44,5,0,0.4,,True,6,open,
+E3 wind closure,E3-Intermediate-wind,Intermediate,weekday,360.0,Optimal,124.62,135.621,44,44,19,4,0.059,51.13,8003,122.7,193.2,44.0,359.9,19,0.432,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,37,7,0,0.3,4 19 15,True,7,wind,
+E3 wind closure,E3-Advanced-open,Advanced,weekday,360.0,Optimal,132.92,144.915,48,52,21,4,0.055,60.12,14424,103.1,218.3,38.5,359.9,14,0.292,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,16,34,2,0.16,,True,11,open,
+E3 wind closure,E3-Advanced-wind,Advanced,weekday,360.0,Optimal,125.43,137.682,49,49,19,4,0.06,56.86,13466,97.5,223.5,39.0,359.9,15,0.306,8,N1 N2 N3 N4 N5 N6 N7 N9,0,15,34,0,0.44,4 19 15,True,8,wind,
+E3 wind closure,E3-Expert-open,Expert,weekday,360.0,Optimal,111.16,124.409,53,57,18,5,0.062,63.02,18874,84.0,244.9,31.0,359.9,3,0.057,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,9,19,29,0.24,,True,3,open,
+E3 wind closure,E3-Expert-wind,Expert,weekday,360.0,Optimal,93.88,108.131,57,53,18,4,0.062,53.7,16570,71.6,250.7,37.0,359.3,3,0.053,8,N1 N2 N3 N5 N6 N7 N8 N9,0,1,32,20,0.32,4 19 15,True,3,wind,
+E4 diminishing returns,E4-Beginner-DR,Beginner,weekday,360.0,Optimal,74.79,83.295,34,41,17,7,0.076,43.85,7754,175.4,152.9,31.5,359.8,18,0.529,8,N1 N2 N3 N4 N7 N8 N9 N10,4,37,0,0,0.29,,True,6,,with
+E4 diminishing returns,E4-Beginner-noDR,Beginner,weekday,360.0,Optimal,106.69,113.938,29,56,4,27,0.466,56.71,10617,226.8,117.6,15.5,360.0,2,0.069,4,N1 N3 N7 N8,1,55,0,0,0.13,,False,1,,without
+E4 diminishing returns,E4-Intermediate-DR,Intermediate,weekday,360.0,Optimal,136.43,146.675,41,49,19,8,0.073,57.2,9644,137.3,185.2,37.5,360.0,16,0.39,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,44,5,0,0.54,,True,6,,with
+E4 diminishing returns,E4-Intermediate-noDR,Intermediate,weekday,360.0,Optimal,219.84,229.341,38,75,4,37,0.397,76.45,14381,183.5,156.5,20.0,360.0,1,0.026,4,N1 N3 N7 N8,0,75,0,0,0.12,,False,1,,without
+E4 diminishing returns,E4-Advanced-DR,Advanced,weekday,360.0,Optimal,132.92,144.915,48,52,21,4,0.055,60.12,14424,103.1,218.3,38.5,359.9,14,0.292,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,16,34,2,0.19,,True,11,,with
+E4 diminishing returns,E4-Advanced-noDR,Advanced,weekday,360.0,Optimal,204.66,215.91,45,45,3,43,0.914,71.97,17274,123.4,212.3,23.5,359.2,1,0.022,4,N1 N2 N5 N6,0,0,45,0,0.2,,False,1,,without
+E4 diminishing returns,E4-Expert-DR,Expert,weekday,360.0,Optimal,111.16,124.409,53,57,18,5,0.062,63.02,18874,84.0,244.9,31.0,359.9,3,0.057,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,9,19,29,0.21,,True,3,,with
+E4 diminishing returns,E4-Expert-noDR,Expert,weekday,360.0,Optimal,199.44,213.442,56,57,4,54,0.898,73.37,21293,97.8,230.7,29.0,357.5,1,0.018,4,N1 N3 N7 N8,0,3,0,54,0.33,,False,1,,without
+E5 time budget,E5-Beginner-120,Beginner,weekday,120.0,Optimal,30.05,33.054,12,16,7,4,0.164,16.47,2449,65.9,45.1,9.0,119.9,6,0.5,6,N1 N3 N4 N7 N8 N9,3,13,0,0,0.09,,True,1,,
+E5 time budget,E5-Beginner-180,Beginner,weekday,180.0,Optimal,42.44,46.943,18,22,11,4,0.103,23.27,3303,93.1,70.7,16.0,179.7,12,0.667,7,N1 N2 N3 N4 N7 N8 N9,3,19,0,0,0.24,,True,3,,
+E5 time budget,E5-Beginner-240,Beginner,weekday,240.0,Optimal,54.25,60.255,24,28,14,4,0.079,29.92,4293,119.7,96.8,23.5,240.0,16,0.667,7,N1 N2 N3 N4 N7 N8 N9,3,25,0,0,0.14,,True,6,,
+E5 time budget,E5-Beginner-300,Beginner,weekday,300.0,Optimal,64.82,72.318,30,34,17,4,0.064,35.78,5646,143.1,127.6,29.0,299.7,18,0.6,8,N1 N2 N3 N4 N7 N8 N9 N10,4,30,0,0,0.35,,True,6,,
+E5 time budget,E5-Beginner-360,Beginner,weekday,360.0,Optimal,74.79,83.295,34,41,17,7,0.076,43.85,7754,175.4,152.9,31.5,359.8,18,0.529,8,N1 N2 N3 N4 N7 N8 N9 N10,4,37,0,0,0.3,,True,6,,
+E5 time budget,E5-Intermediate-120,Intermediate,weekday,120.0,Optimal,55.61,59.114,14,18,9,4,0.13,20.2,2867,48.5,57.9,13.5,119.9,7,0.5,6,N1 N3 N4 N7 N8 N9,0,18,0,0,0.52,,True,3,,
+E5 time budget,E5-Intermediate-180,Intermediate,weekday,180.0,Optimal,78.36,83.609,21,25,12,4,0.091,28.36,3964,68.1,89.8,21.5,179.4,13,0.619,7,N1 N2 N3 N4 N7 N8 N9,0,25,0,0,0.41,,True,5,,
+E5 time budget,E5-Intermediate-240,Intermediate,weekday,240.0,Optimal,99.4,106.397,28,36,14,8,0.103,39.39,5956,94.5,118.4,27.0,240.0,14,0.5,7,N1 N2 N3 N4 N7 N8 N9,0,36,0,0,0.2,,True,6,,
+E5 time budget,E5-Intermediate-300,Intermediate,weekday,300.0,Optimal,118.32,126.824,34,42,16,8,0.085,49.37,8112,118.5,150.1,30.5,299.1,14,0.412,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,37,5,0,0.35,,True,6,,
+E5 time budget,E5-Intermediate-360,Intermediate,weekday,360.0,Optimal,136.43,146.675,41,49,19,8,0.073,57.2,9644,137.3,185.2,37.5,360.0,16,0.39,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,44,5,0,0.46,,True,6,,
+E5 time budget,E5-Advanced-120,Advanced,weekday,120.0,Optimal,56.18,59.933,15,17,10,4,0.128,22.77,5131,39.0,71.0,10.0,120.0,2,0.133,8,N1 N2 N3 N5 N6 N7 N8 N9,0,5,12,0,1.05,,True,2,,
+E5 time budget,E5-Advanced-180,Advanced,weekday,180.0,Optimal,79.29,84.789,22,26,11,4,0.109,34.39,8006,59.0,106.9,13.5,179.3,2,0.091,8,N1 N2 N3 N5 N6 N7 N8 N9,0,9,16,1,0.38,,True,2,,
+E5 time budget,E5-Advanced-240,Advanced,weekday,240.0,Optimal,98.53,106.281,31,35,13,4,0.086,44.33,9834,76.0,142.4,21.5,239.9,5,0.161,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,12,21,2,0.14,,True,3,,
+E5 time budget,E5-Advanced-300,Advanced,weekday,300.0,Optimal,116.16,125.913,39,43,16,4,0.072,52.99,12082,90.8,179.5,29.5,299.8,9,0.231,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,14,27,2,0.12,,True,7,,
+E5 time budget,E5-Advanced-360,Advanced,weekday,360.0,Optimal,132.92,144.915,48,52,21,4,0.055,60.12,14424,103.1,218.3,38.5,359.9,14,0.292,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,16,34,2,0.16,,True,11,,
+E5 time budget,E5-Expert-120,Expert,weekday,120.0,Optimal,46.86,51.105,17,18,11,4,0.117,22.76,6583,30.4,79.8,9.5,119.7,1,0.059,7,N1 N2 N3 N5 N6 N7 N8,0,2,7,9,0.71,,True,1,,
+E5 time budget,E5-Expert-180,Expert,weekday,180.0,Optimal,65.4,72.403,28,29,16,4,0.073,31.96,9434,42.6,121.7,15.5,179.9,1,0.036,8,N1 N2 N3 N5 N6 N7 N8 N9,0,3,10,16,0.18,,True,1,,
+E5 time budget,E5-Expert-240,Expert,weekday,240.0,Optimal,82.48,90.976,34,35,17,4,0.071,40.33,12676,53.8,165.6,20.5,239.9,2,0.059,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,3,12,20,0.52,,True,2,,
+E5 time budget,E5-Expert-300,Expert,weekday,300.0,Optimal,98.22,108.966,43,45,17,4,0.068,51.59,15852,68.8,206.2,25.0,300.0,2,0.047,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,5,15,25,0.35,,True,2,,
+E5 time budget,E5-Expert-360,Expert,weekday,360.0,Optimal,111.16,124.409,53,57,18,5,0.062,63.02,18874,84.0,244.9,31.0,359.9,3,0.057,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,9,19,29,0.17,,True,3,,

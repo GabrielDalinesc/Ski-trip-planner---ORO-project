@@ -1,0 +1,29 @@
+step,start,end,kind,id,name,from,to,category,wait_min,move_min,enjoyment
+1,09:00,09:05,L,7,Karaman greben,N1,N3,Lift,1.5,4.08,-0.25
+2,09:05,09:08,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+3,09:08,09:13,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+4,09:13,09:18,S,8a,Mali karaman,N7,N3,Blue,0.0,4.94,2.472
+5,09:18,09:21,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+6,09:21,09:26,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+7,09:26,09:31,S,8a,Mali karaman,N7,N3,Blue,0.0,4.94,2.472
+8,09:31,09:34,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.144
+9,09:34,09:39,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+10,09:39,09:44,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+11,09:44,09:47,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.144
+12,09:47,09:51,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+13,09:51,09:57,S,9a,Marine vode,N7,N9,Blue,0.0,5.68,2.838
+14,09:57,10:03,L,10,Karaman,N9,N7,Lift,1.0,4.5,-0.25
+15,10:03,10:08,S,9a,Marine vode,N7,N9,Blue,0.0,5.68,2.838
+16,10:08,10:14,L,10,Karaman,N9,N7,Lift,1.0,4.5,-0.25
+17,10:14,10:19,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+18,10:19,10:24,S,7,Karaman greben,N3,N1,Blue,0.0,5.1,2.55
+19,10:24,10:29,L,3,Krst,N1,N4,Lift,1.0,4.3,-0.25
+20,10:29,10:34,S,5a,Treska,N4,N1,Blue,0.0,5.22,2.608
+21,10:34,10:40,L,3,Krst,N1,N4,Lift,1.0,4.3,-0.25
+22,10:40,10:45,S,5a,Treska,N4,N1,Blue,0.0,5.22,2.608
+23,10:45,10:48,L,2,Malo jezero,N1,N1_MJ,Lift,0.5,2.3,-0.25
+24,10:48,10:50,S,2,Malo jezero,N1_MJ,N1,Nursery,0.0,2.09,1.566
+25,10:50,10:52,L,2,Malo jezero,N1,N1_MJ,Lift,0.5,2.3,-0.25
+26,10:52,10:55,S,2,Malo jezero,N1_MJ,N1,Nursery,0.0,2.09,1.566
+27,10:55,10:57,L,2,Malo jezero,N1,N1_MJ,Lift,0.5,2.3,-0.25
+28,10:57,10:59,S,2,Malo jezero,N1_MJ,N1,Nursery,0.0,2.09,1.096

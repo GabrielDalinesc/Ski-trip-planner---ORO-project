@@ -1,0 +1,41 @@
+step,start,end,kind,id,name,from,to,category,wait_min,move_min,enjoyment
+1,09:00,09:02,L,22,Mašinac,N1,N1_MS,Lift,0.5,2.0,-0.25
+2,09:02,09:03,S,22,Mašinac,N1_MS,N1,Nursery,0.0,1.38,1.035
+3,09:03,09:09,L,7,Karaman greben,N1,N3,Lift,1.5,4.08,-0.25
+4,09:09,09:12,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+5,09:12,09:17,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+6,09:17,09:22,S,8a,Mali karaman,N7,N3,Blue,0.0,4.94,2.472
+7,09:22,09:25,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+8,09:25,09:30,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+9,09:30,09:35,S,8a,Mali karaman,N7,N3,Blue,0.0,4.94,2.472
+10,09:35,09:38,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.144
+11,09:38,09:43,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+12,09:43,09:47,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+13,09:47,09:51,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.144
+14,09:51,09:55,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+15,09:55,10:01,S,9a,Marine vode,N7,N9,Blue,0.0,5.68,2.838
+16,10:01,10:06,L,10,Karaman,N9,N7,Lift,1.0,4.5,-0.25
+17,10:06,10:12,S,9a,Marine vode,N7,N9,Blue,0.0,5.68,2.838
+18,10:12,10:18,L,10,Karaman,N9,N7,Lift,1.0,4.5,-0.25
+19,10:18,10:23,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+20,10:23,10:28,S,7,Karaman greben,N3,N1,Blue,0.0,5.1,2.55
+21,10:28,10:33,L,7,Karaman greben,N1,N3,Lift,1.5,4.08,-0.25
+22,10:33,10:38,S,7,Karaman greben,N3,N1,Blue,0.0,5.1,2.55
+23,10:38,10:44,L,4,Pančićev vrh,N1,N2,Lift,1.5,4.63,-0.25
+24,10:44,10:50,S,4d,Pančićev vrh,N2,N1,Blue,0.0,5.09,2.544
+25,10:50,10:55,L,3,Krst,N1,N4,Lift,1.0,4.3,-0.25
+26,10:55,11:00,S,5a,Treska,N4,N1,Blue,0.0,5.22,2.608
+27,11:00,11:05,L,3,Krst,N1,N4,Lift,1.0,4.3,-0.25
+28,11:05,11:11,S,5a,Treska,N4,N1,Blue,0.0,5.22,2.608
+29,11:11,11:16,L,3,Krst,N1,N4,Lift,1.0,4.3,-0.25
+30,11:16,11:20,S,1c,Sunčana dolina,N4,N1,Blue,0.0,4.39,2.196
+31,11:20,11:26,L,3,Krst,N1,N4,Lift,1.0,4.3,-0.25
+32,11:26,11:30,S,1c,Sunčana dolina,N4,N1,Blue,0.0,4.39,2.196
+33,11:30,11:35,L,3,Krst,N1,N4,Lift,1.0,4.3,-0.25
+34,11:35,11:40,S,1b,Sunčana dolina,N4,N1,Blue,0.0,4.46,2.232
+35,11:40,11:45,L,3,Krst,N1,N4,Lift,1.0,4.3,-0.25
+36,11:45,11:49,S,1b,Sunčana dolina,N4,N1,Blue,0.0,4.46,2.232
+37,11:49,11:52,L,2,Malo jezero,N1,N1_MJ,Lift,0.5,2.3,-0.25
+38,11:52,11:54,S,2,Malo jezero,N1_MJ,N1,Nursery,0.0,2.09,1.566
+39,11:54,11:57,L,2,Malo jezero,N1,N1_MJ,Lift,0.5,2.3,-0.25
+40,11:57,11:59,S,2,Malo jezero,N1_MJ,N1,Nursery,0.0,2.09,1.566

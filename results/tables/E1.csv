@@ -1,0 +1,5 @@
+experiment,scenario,skill,crowd,t_max,status,objective,gross_enjoyment,lift_rides,runs,distinct_slopes,max_repeats_one_slope,slope_concentration_hhi,ski_km,vertical_m,ski_min,lift_ride_min,queue_min,total_min,central_lift_rides,central_lift_share,hubs_visited,hubs,runs_nursery,runs_blue,runs_red,runs_black,solve_s,closed_lifts,diminishing_returns,arterial_rides_4_7
+E1 skill profiles,E1-Beginner,Beginner,weekday,360.0,Optimal,74.79,83.295,34,41,17,7,0.076,43.85,7754,175.4,152.9,31.5,359.8,18,0.529,8,N1 N2 N3 N4 N7 N8 N9 N10,4,37,0,0,0.27,,True,6
+E1 skill profiles,E1-Intermediate,Intermediate,weekday,360.0,Optimal,136.43,146.675,41,49,19,8,0.073,57.2,9644,137.3,185.2,37.5,360.0,16,0.39,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,44,5,0,0.5,,True,6
+E1 skill profiles,E1-Advanced,Advanced,weekday,360.0,Optimal,132.92,144.915,48,52,21,4,0.055,60.12,14424,103.1,218.3,38.5,359.9,14,0.292,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,16,34,2,0.18,,True,11
+E1 skill profiles,E1-Expert,Expert,weekday,360.0,Optimal,111.16,124.409,53,57,18,5,0.062,63.02,18874,84.0,244.9,31.0,359.9,3,0.057,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,9,19,29,0.15,,True,3

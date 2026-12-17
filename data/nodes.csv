@@ -1,0 +1,17 @@
+node_id,name,elevation_m,x,kind,parent
+N1,Dolina Sportova (base),1770,-1.8,hub,
+N2,Pančićev Vrh (summit),2017,-0.4,hub,
+N3,Karaman Greben top,1934,1.6,hub,
+N4,Suvo Rudište / Krst top,1886,-4.6,hub,
+N5,Duboka valley base,1630,0.6,hub,
+N6,Krčmar bottom,1546,-3.3,hub,
+N7,Mali Karaman top,1920,3.6,hub,
+N8,Gvozdac / Kneževske Bare bottom,1650,2.6,hub,
+N9,Jaram & Gobelja sector,1778,5.6,hub,
+N10,Brzeće sub-base,1075,4.6,hub,
+N1_MJ,Malo jezero lift top,1846,-2.6,virtual,N1
+N1_MS,Mašinac lift top,1815,-1.2,virtual,N1
+N3_VU,Vučak 2 lift top,1954,1.0,virtual,N3
+N9_JA,Jaram lift top,1846,6.3,virtual,N9
+N9_GR,Gobelja relej lift top,1958,6.8,virtual,N9
+N9_GO,Gobelja lift top,2010,5.9,virtual,N9

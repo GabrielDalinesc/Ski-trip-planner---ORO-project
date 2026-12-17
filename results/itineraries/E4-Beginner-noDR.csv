@@ -1,0 +1,86 @@
+step,start,end,kind,id,name,from,to,category,wait_min,move_min,enjoyment
+1,09:00,09:05,L,7,Karaman greben,N1,N3,Lift,1.5,4.08,-0.25
+2,09:05,09:08,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+3,09:08,09:13,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+4,09:13,09:18,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+5,09:18,09:21,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+6,09:21,09:26,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+7,09:26,09:31,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+8,09:31,09:34,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+9,09:34,09:39,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+10,09:39,09:43,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+11,09:43,09:47,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+12,09:47,09:51,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+13,09:51,09:56,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+14,09:56,09:59,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+15,09:59,10:04,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+16,10:04,10:09,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+17,10:09,10:12,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+18,10:12,10:17,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+19,10:17,10:22,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+20,10:22,10:25,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+21,10:25,10:30,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+22,10:30,10:34,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+23,10:34,10:38,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+24,10:38,10:42,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+25,10:42,10:47,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+26,10:47,10:51,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+27,10:51,10:55,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+28,10:55,11:00,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+29,11:00,11:03,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+30,11:03,11:08,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+31,11:08,11:13,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+32,11:13,11:16,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+33,11:16,11:21,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+34,11:21,11:26,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+35,11:26,11:29,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+36,11:29,11:33,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+37,11:33,11:38,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+38,11:38,11:42,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+39,11:42,11:46,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+40,11:46,11:51,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+41,11:51,11:54,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+42,11:54,11:59,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+43,11:59,12:04,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+44,12:04,12:07,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+45,12:07,12:12,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+46,12:12,12:17,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+47,12:17,12:20,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+48,12:20,12:25,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+49,12:25,12:29,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+50,12:29,12:33,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+51,12:33,12:37,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+52,12:37,12:42,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+53,12:42,12:45,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+54,12:45,12:50,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+55,12:50,12:55,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+56,12:55,12:58,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+57,12:58,13:03,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+58,13:03,13:08,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+59,13:08,13:11,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+60,13:11,13:16,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+61,13:16,13:21,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+62,13:21,13:24,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+63,13:24,13:28,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+64,13:28,13:33,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+65,13:33,13:37,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+66,13:37,13:41,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+67,13:41,13:46,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+68,13:46,13:49,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+69,13:49,13:54,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+70,13:54,13:59,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+71,13:59,14:02,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+72,14:02,14:07,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+73,14:07,14:12,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+74,14:12,14:15,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+75,14:15,14:19,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+76,14:19,14:24,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+77,14:24,14:28,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+78,14:28,14:32,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+79,14:32,14:37,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+80,14:37,14:40,S,14,Kneževske bare,N3,N8,Blue,0.0,3.27,1.634
+81,14:40,14:45,L,19,Gvozdac,N8,N7,Lift,0.5,4.12,-0.25
+82,14:45,14:50,S,8,Mali karaman,N7,N3,Blue,0.0,4.88,2.442
+83,14:50,14:55,S,7a,Karaman greben,N3,N1,Blue,0.0,4.64,2.32
+84,14:55,14:57,L,2,Malo jezero,N1,N1_MJ,Lift,0.5,2.3,-0.25
+85,14:57,14:59,S,2,Malo jezero,N1_MJ,N1,Nursery,0.0,2.09,1.566

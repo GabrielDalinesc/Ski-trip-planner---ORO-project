@@ -1,0 +1,9 @@
+experiment,scenario,skill,crowd,t_max,status,objective,gross_enjoyment,lift_rides,runs,distinct_slopes,max_repeats_one_slope,slope_concentration_hhi,ski_km,vertical_m,ski_min,lift_ride_min,queue_min,total_min,central_lift_rides,central_lift_share,hubs_visited,hubs,runs_nursery,runs_blue,runs_red,runs_black,solve_s,closed_lifts,diminishing_returns,arterial_rides_4_7,dr
+E4 diminishing returns,E4-Beginner-DR,Beginner,weekday,360.0,Optimal,74.79,83.295,34,41,17,7,0.076,43.85,7754,175.4,152.9,31.5,359.8,18,0.529,8,N1 N2 N3 N4 N7 N8 N9 N10,4,37,0,0,0.29,,True,6,with
+E4 diminishing returns,E4-Beginner-noDR,Beginner,weekday,360.0,Optimal,106.69,113.938,29,56,4,27,0.466,56.71,10617,226.8,117.6,15.5,360.0,2,0.069,4,N1 N3 N7 N8,1,55,0,0,0.13,,False,1,without
+E4 diminishing returns,E4-Intermediate-DR,Intermediate,weekday,360.0,Optimal,136.43,146.675,41,49,19,8,0.073,57.2,9644,137.3,185.2,37.5,360.0,16,0.39,10,N1 N2 N3 N4 N5 N6 N7 N8 N9 N10,0,44,5,0,0.54,,True,6,with
+E4 diminishing returns,E4-Intermediate-noDR,Intermediate,weekday,360.0,Optimal,219.84,229.341,38,75,4,37,0.397,76.45,14381,183.5,156.5,20.0,360.0,1,0.026,4,N1 N3 N7 N8,0,75,0,0,0.12,,False,1,without
+E4 diminishing returns,E4-Advanced-DR,Advanced,weekday,360.0,Optimal,132.92,144.915,48,52,21,4,0.055,60.12,14424,103.1,218.3,38.5,359.9,14,0.292,9,N1 N2 N3 N4 N5 N6 N7 N8 N9,0,16,34,2,0.19,,True,11,with
+E4 diminishing returns,E4-Advanced-noDR,Advanced,weekday,360.0,Optimal,204.66,215.91,45,45,3,43,0.914,71.97,17274,123.4,212.3,23.5,359.2,1,0.022,4,N1 N2 N5 N6,0,0,45,0,0.2,,False,1,without
+E4 diminishing returns,E4-Expert-DR,Expert,weekday,360.0,Optimal,111.16,124.409,53,57,18,5,0.062,63.02,18874,84.0,244.9,31.0,359.9,3,0.057,9,N1 N2 N3 N5 N6 N7 N8 N9 N10,0,9,19,29,0.21,,True,3,with
+E4 diminishing returns,E4-Expert-noDR,Expert,weekday,360.0,Optimal,199.44,213.442,56,57,4,54,0.898,73.37,21293,97.8,230.7,29.0,357.5,1,0.018,4,N1 N3 N7 N8,0,3,0,54,0.33,,False,1,without
